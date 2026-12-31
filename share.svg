@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Suryansh Divyansh Kirana Store</title>
+  <desc id="desc">Everyday groceries in Gurwalia, Kushinagar</desc>
+  <rect width="1200" height="630" fill="#f7f7ee"/>
+  <rect x="54" y="54" width="1092" height="522" rx="34" fill="#e4ebd4" stroke="#dce6ce" stroke-width="3"/>
+  <circle cx="174" cy="170" r="72" fill="#173e2b"/>
+  <path d="M140 198v-57h68v57M130 153h88l-10-28h-68zM150 198v-35h48v35" fill="none" stroke="#eff5dc" stroke-width="10" stroke-linejoin="round"/>
+  <text x="290" y="205" fill="#13241b" font-family="Arial, sans-serif" font-size="54" font-weight="700">Suryansh Divyansh</text>
+  <text x="290" y="270" fill="#34533e" font-family="Arial, sans-serif" font-size="42">Kirana Store</text>
+  <line x1="120" y1="370" x2="1080" y2="370" stroke="#a7b79c" stroke-width="3"/>
+  <text x="120" y="450" fill="#173e2b" font-family="Arial, sans-serif" font-size="42" font-weight="600">Everyday groceries, close to home</text>
+  <text x="120" y="510" fill="#526458" font-family="Arial, sans-serif" font-size="30">Gurwalia, Kushinagar</text>
+</svg>
