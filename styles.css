@@ -3,3 +3,6 @@
 
 @media(max-width:480px){.buy{display:grid;grid-template-columns:minmax(0,1fr);justify-items:stretch;gap:6px;padding-top:8px}.buy .add,.buy .step{width:100%}.buy .step{justify-content:space-between}.price{min-height:1.5em}.details h3{min-height:2.6em}.step button{flex:0 0 44px}}
 .visit-note{color:var(--muted);margin-top:6px;font-size:.9rem}.credit{white-space:normal}.credit a{text-decoration:underline;text-underline-offset:.18em}
+
+/* Personal developer credit; store/organisation mark remains independent. */
+.credit-profile{display:inline-flex;align-items:center;gap:6px;vertical-align:middle}.credit-profile img{width:24px;height:24px;border-radius:5px;object-fit:contain;flex:none}

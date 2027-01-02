@@ -14,3 +14,7 @@ The catalog starts in Hindi. English changes the full interface; Hindi, Roman Hi
 - Verify the Call and WhatsApp contact roles, the Directions pin, and store hours.
 - Confirm pickup/delivery terms with the store. Do not publish advance UPI, delivery promises, or charges before confirmation.
 - Open WhatsApp only with fictional information for QA. Don't send it. Don't test with a payment.
+
+## Website attribution
+
+Website developed by [Suryansh Mishra (@notrealsuryansh)](https://about-suryansh.netlify.app/). [GitHub profile](https://github.com/notrealsuryansh). The personal SM signature is a developer credit; the website retains its own organisation/store identity.
